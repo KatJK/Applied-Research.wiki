@@ -1,0 +1,1 @@
+Gather information on public sentiment about policy change through focus groups, surveys, public meetings led by advisory group members.
